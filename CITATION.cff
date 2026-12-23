@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the paper below."
+title: "Structured splines indices of trunk deformity: code"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/peterajemba/structured-splines-trunk-indices"
+authors:
+  - family-names: Ajemba
+    given-names: Peter O.
+    affiliation: Independent Researcher
+keywords:
+  - trunk deformity
+  - scoliosis
+  - surface topography
+  - structured splines
+  - 3D body scanning
+preferred-citation:
+  type: article
+  title: "Structured splines indices of trunk deformity: accuracy, robustness and repeatability on repeat surface scans"
+  authors:
+    - family-names: Ajemba
+      given-names: Peter O.
+      affiliation: Independent Researcher
+  journal: "Computer Methods and Programs in Biomedicine"
+  status: submitted
