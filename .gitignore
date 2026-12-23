@@ -1,0 +1,15 @@
+# Data sets stay out of the repository (see README)
+data/
+# Per-scan results from the IEEE IC 3DBP set are never committed
+results/v2/ieee_scans_v2.csv
+results/v2/ieee_repeat_v2.json
+results/v2/rebuild_control*.json
+results/v2/rebuild_control*.csv
+results/v2/vitus_ss20.json
+results/v2/*.partial
+results/v2/paper_figures/
+# Python clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
